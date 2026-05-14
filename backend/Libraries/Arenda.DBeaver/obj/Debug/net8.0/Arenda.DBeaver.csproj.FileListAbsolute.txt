@@ -1,0 +1,12 @@
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\bin\Debug\net8.0\Arenda.DBeaver.deps.json
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\bin\Debug\net8.0\Arenda.DBeaver.dll
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\bin\Debug\net8.0\Arenda.DBeaver.pdb
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\Arenda.DBeaver.csproj.AssemblyReference.cache
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\Arenda.DBeaver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\Arenda.DBeaver.AssemblyInfoInputs.cache
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\Arenda.DBeaver.AssemblyInfo.cs
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\Arenda.DBeaver.csproj.CoreCompileInputs.cache
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\Arenda.DBeaver.dll
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\refint\Arenda.DBeaver.dll
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\Arenda.DBeaver.pdb
+C:\Users\261023\Desktop\BEZGINA_SOFIA\backend\Libraries\Arenda.DBeaver\obj\Debug\net8.0\ref\Arenda.DBeaver.dll

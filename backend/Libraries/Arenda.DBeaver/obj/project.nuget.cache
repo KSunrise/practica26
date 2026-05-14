@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "32ji9psh1c4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\261023\\Desktop\\BEZGINA_SOFIA\\backend\\Libraries\\Arenda.DBeaver\\Arenda.DBeaver.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\261023\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\261023\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.0\\microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\261023\\.nuget\\packages\\npgsql\\10.0.1\\npgsql.10.0.1.nupkg.sha512",
+    "C:\\Users\\261023\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.11\\system.diagnostics.diagnosticsource.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
